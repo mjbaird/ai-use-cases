@@ -1,10 +1,10 @@
 # SharePoint List HTML Dashboard Builder: skill
 
-The dashboard builder packaged as a reusable **skill**: a `SKILL.md` file with a name, a description and instructions that an agent loads when a request matches. Instead of pasting a prompt each time, you install the skill once. It then runs whenever someone asks for something like *"create a dashboard from this list."*
+The dashboard builder packaged as a **SharePoint site skill**: a `SKILL.md` file with a name, a description and instructions. You upload it once to a site's **Site skills**, and Copilot on that site uses it whenever someone asks for something like *"create a dashboard from this list."* Nobody has to paste a prompt.
 
 | | |
 |---|---|
-| **Tools** | Microsoft Copilot (agent skills) |
+| **Tools** | Copilot in SharePoint (site skills) |
 | **Activity type** | Content synthesis |
 | **Audience** | List owners and site members: no coding needed |
 | **Skill name** | `live-list-dashboard` |
@@ -30,9 +30,11 @@ The skill activates on requests such as:
 
 ## How to install
 
-1. Copy the [`live-list-dashboard/`](live-list-dashboard/) folder, keeping `SKILL.md` inside a folder of the same name.
-2. Zip the folder if your tool expects a zip upload.
-3. Add it wherever your Copilot environment accepts skills.
+1. Download [`live-list-dashboard/SKILL.md`](live-list-dashboard/SKILL.md). Use the **Download raw file** button on GitHub.
+2. In SharePoint, open the site that holds your list and go to **Site skills**.
+3. Select **Create or upload**.
+4. Drag in `SKILL.md`, or a `.zip` of the `live-list-dashboard` folder, and select **Upload**. The name and description fill in automatically from the file.
+5. The skill appears in the list as `live-list-dashboard`. Open a list on that site, open Copilot, and ask it to *"create a dashboard from this list."*
 
 ## Screenshots
 
