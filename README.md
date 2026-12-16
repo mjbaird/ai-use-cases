@@ -21,6 +21,8 @@ Prompts for turning a SharePoint Online list into a live, self-contained HTML da
 | Sample | Type | Tools | Description |
 |---|---|---|---|
 | [Full guided builder](samples/prompts/sharepoint-list-html-dashboard-full/) | Prompt | Microsoft 365 Copilot (premium), Claude Opus | Seven-stage guided build, from connecting to the list through testing, with a complete technical reference for SharePoint's live-data pattern. |
+| [List Copilot version](samples/prompts/sharepoint-list-html-dashboard-list-copilot/) | Prompt | Copilot in SharePoint lists | Compact (under 4,000 characters) version for the Copilot pane inside a list. Copilot reads the list, then builds and publishes a designed dashboard with a left-rail menu and edit links that return to the dashboard. |
+| [Skill](samples/skills/sharepoint-list-html-dashboard-skill/) | Skill | Microsoft Copilot (agent skills) | `live-list-dashboard` skill: the same approval-gated stages as a reusable skill, with a publishing fallback from Site Pages to Documents. |
 
 ## Using these
 
