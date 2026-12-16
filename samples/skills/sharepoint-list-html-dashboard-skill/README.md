@@ -37,4 +37,12 @@ The skill activates on requests such as:
 
    ![The Upload a skill dialog in SharePoint Site skills](assets/upload-skill-dialog.png)
 
-5. The skill appears in the list as `live-list-dashboard`. Open a list on that site, open Copilot, and ask it to *"create a dashboard from this list."*
+5. The skill appears in the Site skills list as `live-list-dashboard`.
+
+## How to run it
+
+1. Open a list on the same site and select **Copilot**.
+2. Type `/` in the Copilot box and choose **Skills**. `/live-list-dashboard` is listed under **Site Skills**.
+3. Pick it and send. You can also ask in plain words, for example *"create a dashboard from this list."* The trigger phrases in the skill's description help Copilot match a request like that to the skill.
+
+![Copilot in a SharePoint list, showing /live-list-dashboard under Site Skills](assets/run-skill-from-list-copilot.webp)
