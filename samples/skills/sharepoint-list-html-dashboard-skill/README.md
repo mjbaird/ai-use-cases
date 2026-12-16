@@ -34,8 +34,7 @@ The skill activates on requests such as:
 2. In SharePoint, open the site that holds your list and go to **Site skills**.
 3. Select **Create or upload**.
 4. Drag in `SKILL.md`, or a `.zip` of the `live-list-dashboard` folder, and select **Upload**. The name and description fill in automatically from the file.
+
+   ![The Upload a skill dialog in SharePoint Site skills](assets/upload-skill-dialog.png)
+
 5. The skill appears in the list as `live-list-dashboard`. Open a list on that site, open Copilot, and ask it to *"create a dashboard from this list."*
-
-## Screenshots
-
-See [`assets/`](assets/).
