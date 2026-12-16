@@ -43,4 +43,4 @@ SharePoint opens uploaded HTML in a sandboxed viewer that blocks `fetch()` calls
 
 ## Screenshots
 
-See [`screenshots/`](screenshots/).
+See [`assets/`](assets/).

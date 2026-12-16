@@ -1,16 +1,26 @@
 # AI Use Cases
 
-A collection of prompts, skills and agent instructions I have found useful in day-to-day work with AI tools. Each use case lives in its own folder with a README (what it's for, which tools it works with, how to use it) and the prompt itself, ready to copy.
+A collection of prompts, skills and agent instructions I have found useful in day-to-day work with AI tools. Samples are grouped by type, loosely following the layout of the [PnP Copilot Prompts](https://github.com/pnp/copilot-prompts) repo:
 
-## Use cases
+```
+samples/
+  prompts/              ← prompts you paste into a chat
+  skills/               ← reusable skills (instructions + resources an agent loads)
+  agent-instructions/   ← system instructions for custom agents
+images/                 ← repo-level images
+```
+
+Each sample has its own folder with a `README.md` (what it's for, which tools it works with, how to use it), the prompt or instructions themselves, and an `assets/` folder for screenshots.
+
+## Samples
 
 ### SharePoint list → HTML dashboard
 
-Prompts for turning a SharePoint Online list into a live, self-contained HTML dashboard, each suited to a different context.
+Prompts for turning a SharePoint Online list into a live, self-contained HTML dashboard, each suited to a different context. Variants share the `sharepoint-list-html-dashboard-` name prefix.
 
-| Use case | Tools | Description |
-|---|---|---|
-| [Full guided builder](sharepoint-list-to-html/full-guided-builder/) | Microsoft 365 Copilot (premium), Claude Opus | Seven-stage guided build, from connecting to the list through testing, with a complete technical reference for SharePoint's live-data pattern. |
+| Sample | Type | Tools | Description |
+|---|---|---|---|
+| [Full guided builder](samples/prompts/sharepoint-list-html-dashboard-full/) | Prompt | Microsoft 365 Copilot (premium), Claude Opus | Seven-stage guided build, from connecting to the list through testing, with a complete technical reference for SharePoint's live-data pattern. |
 
 ## Using these
 
