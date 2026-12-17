@@ -36,7 +36,7 @@ It runs the same seven approval-gated stages as the full version, compressed:
 ## How to use it
 
 1. Open the SharePoint list in your browser.
-2. Select the **Copilot** button in the bottom-right corner.
+2. Open Copilot: select **Copilot** in the list toolbar, or the Copilot button in the bottom-right corner.
 3. Paste the prompt and send it.
 4. Approve each stage before Copilot moves on.
 
