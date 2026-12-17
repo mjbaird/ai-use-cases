@@ -40,11 +40,9 @@ It runs the same seven approval-gated stages as the full version, compressed:
 3. Paste the prompt and send it.
 4. Approve each stage before Copilot moves on.
 
+![The prompt pasted into Copilot in a SharePoint list](assets/prompt-in-list-copilot.webp)
+
 ## Tips
 
 - Viewers only see items they already have permission to read. The dashboard cannot hide columns from someone who can open the list.
 - If you edit the prompt, keep it under 4,000 characters or the list Copilot won't accept it.
-
-## Screenshots
-
-See [`assets/`](assets/).
